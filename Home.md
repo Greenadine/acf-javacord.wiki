@@ -2,4 +2,4 @@ This wiki will only cover specifics for this implementation of ACF. For ACF-spec
 
 ## Documentation
 * [Annotations](annotations) - All the additional annotations provided by ACF Javacord.
-* [Command Contexts](command-contexts) - All the ACF-specific context resolvers.
+* [Command Contexts](command-contexts) - All the Javacord-specific context resolvers.
