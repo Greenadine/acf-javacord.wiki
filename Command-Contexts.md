@@ -7,8 +7,8 @@ Additionally, ACF Javacord comes with a `Member` object, which represents a `Use
 ```java
 @Default
 public void onCommand(JavacordCommandEvent event, Member member) {
-    event.reply(member.getDisplayName());
     // This displays either the User's nickname within the server of the context, or the username.
+    event.reply(member.getDisplayName());
 }
 ```
 
@@ -16,7 +16,7 @@ The `@Author` annotation can be applied to a `Member` as well, allowing for quic
 ```java
 @Default
 public void onCommand(JavacordCommandEvent event, @Author Member member) {
-    event.reply(member.getDisplayName());
     // This displays the display name of the User that issued the command within the context's server.
+    event.reply(member.getDisplayName());
 }
 ```
