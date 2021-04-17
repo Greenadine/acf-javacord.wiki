@@ -4,7 +4,7 @@ For installing ACF-Javacord, see the project's [readme file](https://github.com/
 # Creating a command manager
 
 To create a new command manager, you first want to create a command config provider class to manage the bot's prefix(es`). To do that, create the following class:
-```
+```java
 public class ExampleCommandConfig implements CommandConfig {
 
     @NotNull
@@ -19,7 +19,7 @@ public class ExampleCommandConfig implements CommandConfig {
 ```
 
 After you've created your config provider, use it to create a `JavacordCommandManager`, like this:
-```
+```java
 JavacordCommandManager commandManager = new JavacordOptions().configProvider(new ExampleCommandConfig()).create( [DiscordApi instance here] );
 ```
 
