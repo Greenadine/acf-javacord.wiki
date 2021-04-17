@@ -1,5 +1,5 @@
 # Installation
-For installing ACF-Javacord, see the project's [readme file](https://github.com/Greenadine/acf-javacord#readme).
+For installing ACF-Javacord, see the project's [ReadMe file](https://github.com/Greenadine/acf-javacord#readme).
 
 # Creating a command manager
 
