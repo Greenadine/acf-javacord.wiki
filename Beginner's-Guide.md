@@ -3,7 +3,7 @@ For installing ACF-Javacord, see the project's [readme file](https://github.com/
 
 # Creating a command manager
 
-To create a new command manager, you first want to create a command config provider class to manage the bot's prefix(es`). To do that, create the following class:
+To create a new command manager, you first want to create a command config provider class to manage the bot's prefix(es). To do that, create the following class:
 ```java
 public class ExampleCommandConfig implements CommandConfig {
 
