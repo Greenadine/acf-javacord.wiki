@@ -1,5 +1,44 @@
 # Installation
-For installing ACF-Javacord, see the project's [ReadMe file](https://github.com/Greenadine/acf-javacord#readme).
+Add the .jar file to a new `/libs` folder (or a different one) within the project.
+### Maven
+```xml
+<repositories>
+    <repository>
+        <id>aikar</id>
+        <url>https://repo.aikar.co/content/groups/aikar/</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>co.aikar</groupId>
+        <artifactId>acf-core</artifactId>
+        <version>0.5.0</version>
+    </dependency>
+    <dependency>
+        <groupId>nl.greenadine</groupId>
+        <artifactId>acf-javacord</artifactId>
+        <version>0.2</version>
+        <scope>system</scope>
+        <systemPath>${project.basedir}/libs/javacord-0.1.1.jar</systemPath>
+    </dependency>
+</dependencies>
+````
+### Gradle
+````gradle
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+    
+    maven { url = "https://repo.aikar.co/content/groups/aikar/" }
+}
+
+dependencies {
+    implementation 'co.aikar:acf-core:0.5.0-SNAPSHOT'
+    implementation files('libs/acf-javacord-0.2.jar')
+}
+````
 
 # Creating a command manager
 
