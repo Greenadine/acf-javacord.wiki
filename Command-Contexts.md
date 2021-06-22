@@ -4,7 +4,7 @@ ACF Javacord comes with some pre-defined command context handlers for generic Ja
 - `ChannelType`
 - `DiscordApi` (Issuer-only)
 - `Server` (Issuer-only)
-- `User` / `Member`
+- `User`
 - `Channel` (Issuer-aware)
   - `PrivateChannel` (Issuer-only)
   - `GroupChannel` (Issuer-only)
@@ -12,7 +12,6 @@ ACF Javacord comes with some pre-defined command context handlers for generic Ja
   - `VoiceChannel` / `ServerVoiceChannel` (Issuer-aware)
 - `Role`
 - `Emoji`
-  - `UnicodeEmoji`
   - `CustomEmoji`
     - `KnownCustomEmoji`
 
