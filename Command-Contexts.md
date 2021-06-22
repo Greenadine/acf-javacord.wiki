@@ -1,9 +1,24 @@
+# Command contexts
 ACF Javacord comes with some pre-defined command context handlers for generic Javacord. These include:
-- `TextChannel` / `ServerTextChannel`,
-- `User`,
-- `Role`.
+- `Message` (Issuer-only)
+- `ChannelType`
+- `DiscordApi` (Issuer-only)
+- `Server` (Issuer-only)
+- `User` / `Member`
+- `Channel` (Issuer-aware)
+  - `PrivateChannel` (Issuer-only)
+  - `GroupChannel` (Issuer-only)
+  - `TextChannel` / `ServerTextChannel` (Issuer-aware)
+  - `VoiceChannel` / `ServerVoiceChannel` (Issuer-aware)
+- `Role`
+- `Emoji`
+  - `UnicodeEmoji`
+  - `CustomEmoji`
+    - `KnownCustomEmoji`
 
-Additionally, ACF Javacord comes with a `Member` object, which represents a `User` within a server's context. It contains all server-specific information and methods of a `User`, and can be used as a command parameter:
+# Additional contexts
+## Member
+ACF Javacord comes with a `Member` object, which represents a `User` within a server's context. It contains all server-specific information and methods of a `User`, and can be used as a command parameter:
 ```java
 @Default
 public void onCommand(JavacordCommandEvent event, Member member) {
@@ -18,5 +33,20 @@ The `@Author` annotation can be applied to a `Member` as well, allowing for quic
 public void onCommand(JavacordCommandEvent event, @Author Member member) {
     // This displays the display name of the User that issued the command within the context's server.
     event.reply(member.getDisplayName());
+}
+```
+
+## UnicodeEmoji
+ACF Javacord also comes with a `UnicodeEmoji` object, which alllows for creating `Emoji` objects out of Unicode emojis, and can also be used as a command parameter:
+```java
+@CommandAlias("unicodetest")
+public class UnicodetestCommand extends BaseCommand {
+
+    @Default
+    public void onCommand(JavacordCommandEvent event, UnicodeEmoji emoji) {
+        // This will reply with the emoji itself.
+        // E.g. "e!unicodetest :smile:" or "e!unicodetest \uD83D\uDE04" or "e!unicodetest 😄" would all result in the same emoji being used in the reply.
+        event.reply(emoji.getMentionTag());
+    }
 }
 ```
