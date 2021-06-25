@@ -36,7 +36,7 @@ public void onCommand(JavacordCommandEvent event, @Author Member member) {
 ```
 
 ## UnicodeEmoji
-ACF Javacord also comes with a `UnicodeEmoji` object, which alllows for creating `Emoji` objects out of Unicode emojis, and can also be used as a command parameter:
+ACF Javacord also comes with a `UnicodeEmoji` object, which allows for creating `Emoji` objects out of Unicode emojis, and can also be used as a command parameter:
 ```java
 @CommandAlias("unicodetest")
 public class UnicodetestCommand extends BaseCommand {
