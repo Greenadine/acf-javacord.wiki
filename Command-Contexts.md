@@ -15,7 +15,7 @@ ACF Javacord comes with some pre-defined command context handlers for generic Ja
   - `CustomEmoji`
     - `KnownCustomEmoji`
 
-# Additional contexts
+# Additional context objects
 ## Member
 ACF Javacord comes with a `Member` object, which represents a `User` within a server's context. It contains all server-specific information and methods of a `User`, and can be used as a command parameter:
 ```java
