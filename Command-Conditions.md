@@ -18,10 +18,11 @@ Prevents the usage of a (sub)command outside servers.
 ```java
 @Default
 @Conditions("serveronly")
-public void onCommand(JavacordCommandEvent event, Member member) {
-    event.reply(member.getDisplayName());
+public void onCommand(JavacordCommandEvent event, User user) {
+    event.reply(user.getName());
 }
 ```
+NOTE: Having `Member` as a parameter will automatically mark a (sub)command as server only.
 
 ## grouponly
 Prevents the usage of a (sub)command outside group chats.
