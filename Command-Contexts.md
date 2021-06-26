@@ -1,8 +1,8 @@
 # Command contexts
 ACF Javacord comes with some pre-defined command context resolvers for generic Javacord. These include:
+- `DiscordApi` (Issuer-only)
 - `Message` (Issuer-only)
 - `ChannelType`
-- `DiscordApi` (Issuer-only)
 - `Server` (Issuer-only)
 - `User`
 - `Channel` (Issuer-aware)
