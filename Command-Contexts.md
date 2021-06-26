@@ -1,5 +1,5 @@
 # Command contexts
-ACF Javacord comes with some pre-defined command context handlers for generic Javacord. These include:
+ACF Javacord comes with some pre-defined command context resolvers for generic Javacord. These include:
 - `Message` (Issuer-only)
 - `ChannelType`
 - `DiscordApi` (Issuer-only)
