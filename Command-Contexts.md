@@ -36,7 +36,7 @@ public void onCommand(JavacordCommandEvent event, @Author Member member) {
 ```
 NOTE: Using the `Member` object as a parameter limits the usage of a command to within servers, as its context resolver retrieves the server in which a command is being invoked.
 
-## UnicodeEmoji
+## UnicodeEmoji _(beta)_
 ACF Javacord also comes with a `UnicodeEmoji` object, which allows for creating `Emoji` objects out of Unicode emojis, and can also be used as a command parameter:
 ```java
 @CommandAlias("unicodetest")
