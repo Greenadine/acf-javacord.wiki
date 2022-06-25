@@ -1,5 +1,5 @@
 ## Installation
-### Option 1
+### Installing to local repository
 The first, and also recommended option is [installing it to your local repository](https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html). After doing this, add the following depending on which build tool you use:
 
 #### Maven (pom.xml)
@@ -38,7 +38,7 @@ dependencies {
 }
 ```
 
-### Option 2
+### Add local .jar file
 The second option is more of a "quick and dirty" solution, but it gets the job done. Follow the instructions listed below based on which build tool you use:
 
 #### Maven (pom.xml)
