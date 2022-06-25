@@ -3,7 +3,7 @@ ACF Javacord provides 4 command conditions.
 
 ## owneronly
 Prevents the usage of a (sub)command by anyone except for the bot's owner.
-### Example:
+### Example
 ```java
 @Default
 @Conditions("owneronly")
@@ -14,7 +14,7 @@ public void onCommand(JavacordCommandEvent event, String message) {
 
 ## serveronly
 Prevents the usage of a (sub)command outside servers.
-### Example:
+### Example
 ```java
 @Default
 @Conditions("serveronly")
@@ -26,7 +26,7 @@ NOTE: Having `Member` as a parameter will automatically mark a (sub)command as s
 
 ## grouponly
 Prevents the usage of a (sub)command outside group chats.
-### Example:
+### Example
 ```java
 @Default
 @Conditions("grouponly")
@@ -37,7 +37,7 @@ public void onCommand(JavacordCommandEvent event, User user) {
 
 ## privateonly
 Prevents the usage of a (sub)command outside private chats (DMs).
-### Example:
+### Example
 ```java
 @Default
 @Conditions("privateonly")
