@@ -15,7 +15,7 @@ The first, and also recommended option is [installing it to your local repositor
     <dependency>
         <groupId>co.aikar</groupId>
         <artifactId>acf-core</artifactId>
-        <version>0.5.0</version>
+        <version>0.5.1-SNAPSHOT</version>
     </dependency>
     <dependency>
         <groupId>nl.greenadine</groupId>
@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'co.aikar:acf-core:0.5.0-SNAPSHOT' // ACF core
+    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT' // ACF core
     implementation 'nl.greenadine:acf-javacord:[VERSION]' // Replace '[VERSION]' with version you want to use
 }
 ```
@@ -57,7 +57,7 @@ Add the following to your `pom.xml`:
     <dependency>
         <groupId>co.aikar</groupId>
         <artifactId>acf-core</artifactId>
-        <version>0.5.0</version>
+        <version>0.5.1-SNAPSHOT</version>
     </dependency>
     <dependency>
         <groupId>nl.greenadine</groupId>
@@ -81,7 +81,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'co.aikar:acf-core:0.5.0-SNAPSHOT' // ACF core
+    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT' // ACF core
     implementation files('libs/acf-javacord-[VERSION].jar') // Replace '[VERSION]' with the version you want to use
 }
 ```
