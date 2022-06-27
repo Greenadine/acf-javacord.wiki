@@ -33,7 +33,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT' // ACF core
+    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
     implementation 'nl.greenadine:acf-javacord:[VERSION]' // Replace '[VERSION]' with version you want to use
 }
 ```
@@ -81,7 +81,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT' // ACF core
+    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
     implementation files('libs/acf-javacord-[VERSION].jar') // Replace '[VERSION]' with the version you want to use
 }
 ```
