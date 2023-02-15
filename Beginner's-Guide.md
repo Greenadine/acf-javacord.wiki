@@ -69,7 +69,7 @@ Add the following to your `pom.xml`:
 </dependencies>
 ```
 
-#### Gradle
+#### Gradle (build.gradle)
 Add the .jar to a local folder on your computer wherever you prefer, and designate said folder as a local repository. Then, add the following to your `build.gradle`:
 ```gradle
 repositories {
