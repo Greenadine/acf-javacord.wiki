@@ -1,8 +1,8 @@
-## Installation
-### Installing to local repository (Recommended)
+# Installation
+## Installing to local repository (Recommended)
 The first, and also recommended option is [installing it to your local repository](https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html). After doing this, add the following depending on which build tool you use:
 
-#### Maven (pom.xml)
+### Maven (pom.xml)
 ```xml
 <repositories>
     <repository>
@@ -25,7 +25,7 @@ The first, and also recommended option is [installing it to your local repositor
 </dependencies>
 ```
 
-#### Gradle (build.gradle)
+### Gradle (build.gradle)
 ```gradle
 repositories {
     mavenLocal()
@@ -38,10 +38,10 @@ dependencies {
 }
 ```
 
-### Add local .jar file
+## Add local .jar file
 The second option is more of a "quick and dirty" solution, but it gets the job done. Follow the instructions listed below based on which build tool you use:
 
-#### Maven (pom.xml)
+### Maven (pom.xml)
 _NOTE: Adding local files to your pom.xml is currently deprecated but still functional within Maven, therefore it is recommended you instead opt for option 1._
 
 Add the following to your `pom.xml`:
@@ -69,7 +69,7 @@ Add the following to your `pom.xml`:
 </dependencies>
 ```
 
-#### Gradle (build.gradle)
+### Gradle (build.gradle)
 Add the .jar to a local folder on your computer wherever you prefer, and designate said folder as a local repository. Then, add the following to your `build.gradle`:
 ```gradle
 repositories {
