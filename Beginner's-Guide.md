@@ -41,16 +41,6 @@ dependencies {
 }
 ```
 
-## SBT
-```sbt
-resolvers +=
-    "greenadine-dev-releases" at "https://repo.greenadine.dev/releases/"
-
-libraryDependencies ++= Seq(
-    "dev.greenadine" %% "acf-javacord" %% "0.4.0"
-)
-```
-
 # Creating a command manager
 
 To create a new command manager, you first want to create a command config provider class to manage the bot's prefix(es). To do that, create the following class:
