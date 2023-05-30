@@ -1,5 +1,5 @@
 # Installation
-ACF Javacord is available on my public repository.
+ACF Javacord is available on my public repository, and can be included into your project with either Maven, Gradle or SBT.
 
 ## Maven
 ```xml
@@ -39,6 +39,16 @@ dependencies {
     implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
     implementation 'dev.greenadine:acf-javacord:0.4.0'
 }
+```
+
+## SBT
+```sbt
+resolvers +=
+    "greenadine-dev-releases" at "https://repo.greenadine.dev/releases/"
+
+libraryDependencies ++= Seq(
+    "dev.greenadine" %% "acf-javacord" %% "0.4.0"
+)
 ```
 
 # Creating a command manager
