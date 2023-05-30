@@ -1,5 +1,5 @@
 # Installation
-ACF Javacord is available on my public repository, and can be included into your project with either Maven, Gradle or SBT.
+ACF Javacord is available on my public repository, and can be included into your project with either Maven or Gradle.
 
 ## Maven
 ```xml
