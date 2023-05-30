@@ -1,13 +1,16 @@
 # Installation
-## Installing to local repository (Recommended)
-See the guide for [installing 3rd party JARs to your local repository](https://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html). After doing this, add the following depending on which build tool you use:
+ACF-Javacord is available on my public repository.
 
-### Maven (pom.xml)
+## Maven
 ```xml
 <repositories>
     <repository>
         <id>aikar</id>
         <url>https://repo.aikar.co/content/groups/aikar/</url>
+    </repository>
+    <repository>
+        <id>greenadine-dev-releases</id>
+        <url>https://repo.greenadine.dev/releases/</url>
     </repository>
 </repositories>
 
@@ -18,71 +21,23 @@ See the guide for [installing 3rd party JARs to your local repository](https://m
         <version>0.5.1-SNAPSHOT</version>
     </dependency>
     <dependency>
-        <groupId>nl.greenadine</groupId>
+        <groupId>dev.greenadine</groupId>
         <artifactId>acf-javacord</artifactId>
-        <version>[VERSION]</version> <!-- Replace '[VERSION]' with the version you want to use -->
+        <version>0.4.0</version>
     </dependency>
 </dependencies>
 ```
 
-### Gradle (build.gradle)
+## Gradle
 ```gradle
 repositories {
-    mavenLocal()
     maven { url = 'https://repo.aikar.co/content/groups/aikar/' }
+    maven { url = "https://repo.greenadine.dev/releases" }
 }
 
 dependencies {
     implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
-    implementation 'nl.greenadine:acf-javacord:[VERSION]' // Replace '[VERSION]' with version you want to use
-}
-```
-
-## Add local .jar file
-The second option is more of a "quick and dirty" solution, but it gets the job done. Follow the instructions listed below based on which build tool you use:
-
-### Maven (pom.xml)
-_NOTE: Adding local files to your pom.xml is currently deprecated but still functional within Maven, therefore it is recommended you instead opt for option 1._
-
-Add the following to your `pom.xml`:
-```xml
-<repositories>
-    <repository>
-        <id>aikar</id>
-        <url>https://repo.aikar.co/content/groups/aikar/</url>
-    </repository>
-</repositories>
-
-<dependencies>
-    <dependency>
-        <groupId>co.aikar</groupId>
-        <artifactId>acf-core</artifactId>
-        <version>0.5.1-SNAPSHOT</version>
-    </dependency>
-    <dependency>
-        <groupId>nl.greenadine</groupId>
-        <artifactId>acf-javacord</artifactId>
-        <version>[VERSION]</version> <!-- Replace '[VERSION]' with the version you added to the local folder -->
-        <scope>system</scope>
-        <systemPath>file://[PATH]y</systemPath> <!-- Replace '[PATH]' with the path to the  -->
-    </dependency>
-</dependencies>
-```
-
-### Gradle (build.gradle)
-Add the .jar to a local folder on your computer wherever you prefer, and designate said folder as a local repository. Then, add the following to your `build.gradle`:
-```gradle
-repositories {
-    flatDir {
-        dirs 'libs'
-    }
-    
-    maven { url = "https://repo.aikar.co/content/groups/aikar/" }
-}
-
-dependencies {
-    implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
-    implementation files('libs/acf-javacord-[VERSION].jar') // Replace '[VERSION]' with the version you want to use
+    implementation 'dev.greenadine:acf-javacord:0.4.0'
 }
 ```
 
