@@ -1,5 +1,5 @@
 # Installation
-ACF-Javacord is available on my public repository.
+ACF Javacord is available on my public repository.
 
 ## Maven
 ```xml
