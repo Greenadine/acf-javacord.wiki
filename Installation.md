@@ -8,7 +8,7 @@ ACF Javacord is available on my public repository, and can be included into your
         <url>https://repo.aikar.co/content/groups/aikar/</url>
     </repository>
     <repository>
-        <id>greenadine-dev-releases</id>
+        <id>greenadine-dev</id>
         <url>https://repo.greenadine.dev/releases/</url>
     </repository>
 </repositories>
