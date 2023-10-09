@@ -1,4 +1,4 @@
-ACF Javacord comes with some pre-defined command context resolvers for generic Javacord. Which command contexts are pre-defined depends on whether you're working with message- or slash commands. The following objects are supported for both kinds of commands:
+ACF Javacord comes with some pre-defined command context resolvers for generic Javacord. The objects listed below are supported for both types of commands, while message commands have additional pre-defined context resolvers. To see these,  see [[Message Command Context Resolvers]].
 
 * `DiscordApi` (Issuer-only)
 * `Message` (Issuer-only)
@@ -19,9 +19,6 @@ ACF Javacord comes with some pre-defined command context resolvers for generic J
   * `UnicodeEmoji`
   * `CustomEmoji`
   * `KnownCustomEmoji`
-
-For slash command-specific resolvers, see [[Slash Command Context Resolvers]].<br/>
-For message command-specific resolvers, see [[Message Command Context Resolvers]].
 
 ## Additional objects
 ### Member
