@@ -42,6 +42,14 @@ public void onCommand(JavacordCommandEvent event, @Flags("other") Member member)
     event.reply(member.getDisplayName());
 }
 ```
+When it is annotated with `@BotUser`, the `Member` object of the bot will be provided.
+```java
+@Default
+public void onCommand(JavacordCommandEvent event, @BotUser Member member) {
+    // This displays the display name of the bot.
+    event.reply(member.getDisplayName());
+}
+```
 
 ### UnicodeEmoji
 ACF Javacord also comes with a `UnicodeEmoji` object, which allows for creating Emoji objects out of Unicode emojis, and can also be used as a command parameter:
