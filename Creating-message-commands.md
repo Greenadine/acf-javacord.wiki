@@ -1,0 +1,1 @@
+The process of creating message commands is the same as depicted in the [ACF core wiki](https://github.com/aikar/commands/wiki/Command-Organization).
