@@ -20,8 +20,8 @@ ACF Javacord comes with some pre-defined command context resolvers for generic J
   * `CustomEmoji`
   * `KnownCustomEmoji`
 
-For message command-specific resolvers, see [[Message Command Context Resolvers]]. <br/>
-For slash command-specific resolvers, see [[Slash Command Context Resolvers]].
+For slash command-specific resolvers, see [[Slash Command Context Resolvers]].<br/>
+For message command-specific resolvers, see [[Message Command Context Resolvers]].
 
 ## Additional objects
 ### Member
