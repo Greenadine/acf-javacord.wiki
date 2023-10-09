@@ -1,1 +1,2 @@
-The documentation has been moved to [my website](https://docs.greenadine.dev/shelves/acf-javacord).
+# Welcome to the wiki!
+See the sidebar on the right to navigate through the wiki.
