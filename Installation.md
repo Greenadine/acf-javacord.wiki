@@ -22,7 +22,7 @@ ACF Javacord is available on my public repository, and can be included into your
     <dependency>
         <groupId>dev.greenadine</groupId>
         <artifactId>acf-javacord</artifactId>
-        <version>0.4.0</version>
+        <version>0.5.0</version>
     </dependency>
 </dependencies>
 ```
@@ -36,6 +36,6 @@ repositories {
 
 dependencies {
     implementation 'co.aikar:acf-core:0.5.1-SNAPSHOT'
-    implementation 'dev.greenadine:acf-javacord:0.4.0'
+    implementation 'dev.greenadine:acf-javacord:0.5.0'
 }
 ```
