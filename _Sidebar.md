@@ -1,6 +1,6 @@
 * [[Installation]]
 * [[Getting Started]]
-* [[Pre-defined Context Resolvers]]
+* [[Pre‐defined Context Resolvers]]
 * Slash Commands
   * [[Creating Slash Commands]]
   * [[Slash Command Context Resolvers]]
