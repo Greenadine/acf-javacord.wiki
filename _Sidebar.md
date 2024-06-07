@@ -5,6 +5,6 @@
 * [[Additional Annotations]]
 * Slash Commands
   * [[Creating Slash Commands]]
-* Mesage Commands
+* Message Commands
   * [[Creating Message Commands]]
   * [[Message Command Context Resolvers]]
