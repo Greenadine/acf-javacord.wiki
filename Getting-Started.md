@@ -1,4 +1,4 @@
-To start using ACF Javacord, you first must create a new command manager. Depending on what kind of commands you want your bot to have - message commands (traditional commands) or slash commands - you create either a `MessageCommandManager` or `SlashCommandManager`. In case you would like to create both kinds of commands for your bot, instead of creating both command managers, you can use the convenience class `JavacordCommandManager`, which combines the two into one single class.
+To start using ACF Javacord, you first must create a new command manager. Depending on what kind of commands you want your bot to have - message (traditional) commands or slash commands - you create either a `MessageCommandManager` or `SlashCommandManager`. In case you would like to create both kinds of commands for your bot, instead of creating both command managers separately, you can use the convenience class `JavacordCommandManager`, which combines the two into one single class.
 
 ## Creating a MessageCommandManager
 When you want to use message commands, you must first create a `CommandConfig`:
